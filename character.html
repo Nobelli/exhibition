@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>角色详情 · 角色展览</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="protected page-character" data-site="角色展览">
+
+  <div class="bg-layer" id="bgLayer"></div>
+  <div class="mask-layer" id="maskLayer"></div>
+
+  <!-- 顶部栏 -->
+  <nav class="topbar">
+    <a class="back-btn" href="index.html">← 返回</a>
+    <span class="bar-name" id="barName"></span>
+  </nav>
+
+  <main class="detail">
+    <!-- 角色头部 -->
+    <header class="hero glass">
+      <div class="avatar" id="avatar"></div>
+      <div class="hero-info">
+        <div class="hero-name" id="heroName"></div>
+        <div class="hero-subtitle" id="heroSubtitle"></div>
+        <div class="tags" id="tags"></div>
+      </div>
+    </header>
+
+    <!-- 内容分区（由 data.js 的 sections 渲染） -->
+    <div class="sections" id="sections"></div>
+  </main>
+
+  <!-- 底部控制面板：背景切换 + 遮罩拉杆 -->
+  <div class="controls glass">
+    <div class="control-row">
+      <span class="control-label">背景</span>
+      <div class="bg-switch" id="bgSwitch"></div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">遮罩</span>
+      <div class="mask-slider">
+        <input type="range" id="maskSlider" min="0" max="0.85" step="0.01">
+        <span class="mask-value" id="maskValue">35%</span>
+      </div>
+    </div>
+    <div class="control-row">
+      <span class="control-label">模糊</span>
+      <div class="mask-slider">
+        <input type="range" id="cardSlider" min="0" max="40" step="1">
+        <span class="mask-value" id="cardValue">60%</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="privacy-overlay" id="privacyOverlay">
+    <div class="privacy-inner glass">
+      <div class="privacy-icon">🔒</div>
+      <p class="privacy-title">内容已隐藏</p>
+      <p class="privacy-desc">检测到页面处于后台 / 未聚焦状态，内容已暂时隐藏。<br>回到页面即可继续浏览。</p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/protect.js"></script>
+  <script src="js/character.js"></script>
+</body>
+</html>

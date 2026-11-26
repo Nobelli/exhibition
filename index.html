@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>角色展览 · 索引</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="protected page-index" data-site="角色展览">
+
+  <div class="bg-layer index-bg"></div>
+  <div class="mask-layer"></div>
+
+  <main class="index-wrap">
+    <header class="site-header glass">
+      <h1 class="site-title">角色展览</h1>
+      <p class="site-subtitle">搜索角色名或关键词，点击卡片进入详情</p>
+    </header>
+
+    <div class="search-box glass">
+      <span class="search-icon">🔍</span>
+      <input id="searchInput" type="text" placeholder="搜索角色名 / 关键词 / 标签…" autocomplete="off">
+      <span class="search-count" id="searchCount"></span>
+    </div>
+
+    <section class="card-grid" id="cardGrid"></section>
+    <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的角色</p>
+  </main>
+
+  <div class="privacy-overlay" id="privacyOverlay">
+    <div class="privacy-inner glass">
+      <div class="privacy-icon">🔒</div>
+      <p class="privacy-title">内容已隐藏</p>
+      <p class="privacy-desc">检测到页面处于后台 / 未聚焦状态，内容已暂时隐藏。<br>回到页面即可继续浏览。</p>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/protect.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
