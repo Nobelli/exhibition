@@ -55,6 +55,9 @@
     window.addEventListener('blur', function () {
       document.body.classList.add('is-hidden');
     });
+    window.addEventListener('pagehide', function () {   // ← 新增
+      document.body.classList.add('is-hidden');
+    });
     window.addEventListener('focus', function () {
       if (!document.hidden) document.body.classList.remove('is-hidden');
     });
