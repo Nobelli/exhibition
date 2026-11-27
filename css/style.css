@@ -401,6 +401,21 @@ a { color: inherit; text-decoration: none; }
     color: var(--text-dim);
     text-align: center;
 }
+.text-toggle {
+  margin-top: 10px;
+  padding: 6px 14px;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+.text-toggle:hover {
+  background: rgba(109, 92, 255, 0.22);
+}
+
 
 /* ---------- 后台隐私遮挡层 ---------- */
 .privacy-overlay {

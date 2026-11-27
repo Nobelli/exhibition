@@ -95,12 +95,41 @@
       });
       card.appendChild(g);
     } else {
-      // text 类型（默认）
+      // text 类型（默认），超过 200 字自动折叠
+      var content = sec.content || '';
       var p = document.createElement('div');
       p.className = 'text-block';
-      p.textContent = sec.content || '';
+
+      if (content.length > 200) {
+        var preview = document.createElement('div');
+        preview.className = 'text-preview';
+        preview.textContent = content.slice(0, 200) + '…';
+
+        var full = document.createElement('div');
+        full.className = 'text-full';
+        full.textContent = content;
+        full.style.display = 'none';   // 全文默认隐藏
+
+        var btn = document.createElement('button');
+        btn.className = 'text-toggle';
+        btn.type = 'button';
+        btn.textContent = '展开全文 ▼';
+        btn.addEventListener('click', function () {
+          var open = full.style.display !== 'none';
+          full.style.display = open ? 'none' : 'block';
+          preview.style.display = open ? 'block' : 'none';
+          btn.textContent = open ? '展开全文 ▼' : '收起 ▲';
+        });
+
+        p.appendChild(preview);
+        p.appendChild(full);
+        p.appendChild(btn);
+      } else {
+        p.textContent = content;
+      }
       card.appendChild(p);
     }
+
 
     sections.appendChild(card);
   });
