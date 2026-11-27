@@ -94,7 +94,7 @@
         g.appendChild(item);
       });
       card.appendChild(g);
-    } else {
+        } else {
       // text 类型（默认），超过 500 字自动折叠
       var content = sec.content || '';
       var p = document.createElement('div');
@@ -129,8 +129,7 @@
       }
       card.appendChild(p);
     }
-
-
+    
     sections.appendChild(card);
   });
 
