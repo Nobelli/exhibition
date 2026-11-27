@@ -95,15 +95,15 @@
       });
       card.appendChild(g);
     } else {
-      // text 类型（默认），超过 200 字自动折叠
+      // text 类型（默认），超过 500 字自动折叠
       var content = sec.content || '';
       var p = document.createElement('div');
       p.className = 'text-block';
 
-      if (content.length > 200) {
+      if (content.length > 500) {
         var preview = document.createElement('div');
         preview.className = 'text-preview';
-        preview.textContent = content.slice(0, 200) + '…';
+        preview.textContent = content.slice(0, 500) + '…';
 
         var full = document.createElement('div');
         full.className = 'text-full';
